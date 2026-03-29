@@ -1,0 +1,18 @@
+# MTA Ignore Patterns
+
+# Ignore build directories
+/build/
+
+# Ignore dependency directories
+/node_modules/
+/vendor/
+
+# Ignore log files
+*.log
+
+# Ignoring development environment files
+.env
+
+# Ignore IDE specific files
+.idea/
+*.sublime-*
